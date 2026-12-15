@@ -1,12 +1,17 @@
 # DIY Force-Feedback Sim Racing Rig
 
-A sim racing rig for PC games, based on a recycled hoverboard motor, which will simulate the force feedback. It will be equipped with a loa-dcell brake pedal as well as other pedals using Hall-effect sensors, a load-cell handbrake and a shifter. All of those parts are built to last as they use technologies like optical sensors, Hall effect and loadcells, which don't wear out with use.
+A sim racing rig for PC games, based on a recycled hoverboard motor, which will simulate the force feedback. It will be equipped with a load-cell brake pedal as well as other pedals using Hall-effect sensors, a load-cell handbrake and a shifter. All of those parts are built to last as they use technologies like optical sensors, Hall effect and load-cells, which don't wear out with use.
+
+![Prototype](docs/images/prototype.jpg)
 
 ## Current state
 
 The sim rig is still in the prototype phase. I tested the motor with my scripts first. After that, I got working force feedback and inputs working in different driving games. It runs on an Arduino Pro Micro with prebuilt firmware, which I plan on replacing with my own. I have established a wireless connection between two ESP32 boards using ESP-NOW protocol, which will be used inside the wheel itself for quick and easy control. 
 
 I have made CAD models of the base around the motor and the wheel, which I will be remodeling to better fit my preferences. Also I am currently collecting parts for this project but at the same time working with what I have. Right now I am testing the optical encoder to replace the steering potentiometer with a much more precise and faster solution.
+
+![Encoder tester](docs/images/encoder_tester.jpg)
+*Encoder tester: Pro Micro reading the optical encoder and showing the count on a 7-segment display*
 
 ## Repository contents
 
@@ -25,6 +30,7 @@ cad/
   Wheel_v.1.f3d        wheel, version 1
 docs/
   pinout.md
+  images/              photos of the prototype
   
 ```
 
