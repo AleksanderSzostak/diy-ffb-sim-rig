@@ -1,0 +1,31 @@
+# --- Secrets (never commit) ---
+arduino_secrets.h
+**/arduino_secrets.h
+.env
+*.env
+
+# --- PlatformIO ---
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# --- Arduino / build output ---
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# --- Editors ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# --- Fusion 360 / CAD temp files ---
+*.f3d.bak
+~$*
+
+# --- OS junk ---
+Thumbs.db
+desktop.ini
+.DS_Store
